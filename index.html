@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grandes Clásicos de la Televisión</title>
+    <style>
+        :root {
+            --color-bg-primary: #121212;
+            --color-bg-secondary: #1e1e1e;
+            --color-text-primary: #ffffff;
+            --color-text-secondary: #b0b0b0;
+            --color-accent: #ff4081;
+            --color-border: #333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--color-bg-primary);
+            color: var(--color-text-primary);
+            margin: 0;
+            padding-top: 60px;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: var(--color-bg-secondary);
+            color: var(--color-text-primary);
+            padding: 1rem 0;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0.5rem 0 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0 1rem;
+        }
+
+        nav a {
+            color: var(--color-text-primary);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--color-accent);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .series-section {
+            background-color: var(--color-bg-secondary);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            border-left: 5px solid var(--color-accent);
+        }
+
+        .series-section h2 {
+            color: var(--color-accent);
+            font-size: 2.5rem;
+            margin-top: 0;
+            border-bottom: 2px solid var(--color-border);
+            padding-bottom: 0.5rem;
+        }
+
+        .series-section h3 {
+            color: var(--color-text-primary);
+            font-size: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .series-section p {
+            line-height: 1.6;
+            color: var(--color-text-secondary);
+        }
+        
+        .characters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .character-card {
+            background-color: var(--color-bg-primary);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .character-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .character-card img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid var(--color-accent);
+            margin-bottom: 1rem;
+        }
+
+        .character-card h4 {
+            margin: 0 0 0.5rem;
+            font-size: 1.2rem;
+            color: var(--color-accent);
+        }
+        
+        .streaming-info {
+            background-color: #333;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+        
+        .streaming-info p {
+            margin: 0;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: var(--color-text-secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--color-border);
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            nav ul li {
+                margin: 0.5rem 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Grandes Clásicos de la Televisión</h1>
+        <nav>
+            <ul>
+                <li><a href="#super-agente-86">Super Agente 86</a></li>
+                <li><a href="#erase-una-vez">Érase una vez</a></li>
+                <li><a href="#thundercats">Thundercats</a></li>
+                <li><a href="#the-walking-dead">The Walking Dead</a></li>
+                <li><a href="#brigada-a">Brigada A</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section id="super-agente-86" class="series-section">
+            <h2>El Súper Agente 86 (Get Smart)</h2>
+            
+            <h3>Descripción de la serie</h3>
+            <p>Es una comedia de espías estadounidense que parodia el género de espionaje de la época de la Guerra Fría. La trama sigue las aventuras de **Maxwell Smart**, el Agente 86, un espía torpe pero con suerte de la agencia gubernamental de CONTROL, que junto a su inteligente y competente compañera, la **Agente 99**, lucha contra la malvada organización KAOS.</p>
+            
+            <h3>10 Personajes y sus interacciones</h3>
+            <div class="characters-grid">
+                <div class="character-card">
+                    <img src="data:image/jpeg;base64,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" alt="Maxwell Smart">
+                    <h4>Maxwell Smart (Agente 86)</h4>
+                    <p>El protagonista principal, un agente secreto de CONTROL conocido por su falta de inteligencia y su torpeza. A pesar de sus errores, siempre consigue salir victorioso gracias a la suerte y a su compañera.</p>
+                </div>
+                <div class="character-card">
+                    <img src="data:image/jpeg;base64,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" alt="Agente 99">
+                    <h4>Agente 99</h4>
+                    <p>La brillante y atractiva compañera de Max. Es muy profesional y a menudo lo salva de sus propios errores. Con el tiempo, se enamora de él y se casan.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="El Jefe">
+                    <h4>El Jefe</h4>
+                    <p>El director de CONTROL, un hombre sarcástico y gruñón que constantemente se frustra con la incompetencia del Agente 86.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Siegfried">
+                    <h4>Siegfried</h4>
+                    <p>El archienemigo de Max y director de operaciones de KAOS. A menudo se le ve en su oficina discutiendo con Max a través del "zapatófono".</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Hymie">
+                    <h4>Hymie</h4>
+                    <p>Un robot con una fuerza inmensa y poca inteligencia, que a menudo ayuda a Max en sus misiones. Es un personaje recurrente y leal a CONTROL.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Starker">
+                    <h4>Starker</h4>
+                    <p>El secuaz de Siegfried. Es un personaje leal, aunque no muy brillante, que a menudo sufre las consecuencias de los fallidos planes de Siegfried.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Agente 13">
+                    <h4>Agente 13</h4>
+                    <p>Un agente de CONTROL que trabaja escondido en lugares inusuales, como buzones o botes de basura, para proporcionar información a Max y la Agente 99.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Larabee">
+                    <h4>Larabee</h4>
+                    <p>Un ayudante del Jefe en CONTROL que a menudo está confundido y es tan torpe como Max.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Agente 44">
+                    <h4>Agente 44</h4>
+                    <p>Otro agente que trabaja escondido en lugares extraños, similar al Agente 13.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Agente 100">
+                    <h4>La Agente 100</h4>
+                    <p>La madre de la Agente 99, que a menudo aparece para ayudar en las misiones.</p>
+                </div>
+            </div>
+            
+            <h3>Plataforma para ver</h3>
+            <div class="streaming-info">
+                <p>Al ser una serie clásica, su disponibilidad en plataformas de streaming puede variar.</p>
+            </div>
+        </section>
+
+        <section id="erase-una-vez" class="series-section">
+            <h2>Érase una vez (Once Upon a Time)</h2>
+            
+            <h3>Descripción de la serie</h3>
+            <p>La serie mezcla el mundo real con los cuentos de hadas. Sigue la historia de **Emma Swan**, una cazarrecompensas cuya vida cambia cuando Henry, el hijo que dio en adopción, la encuentra y la lleva a un pueblo llamado Storybrooke. Allí, él cree que los habitantes son personajes de cuentos de hadas que han olvidado sus verdaderas identidades debido a una maldición de la Reina Malvada.</p>
+            
+            <h3>10 Personajes y sus interacciones</h3>
+            <div class="characters-grid">
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Emma Swan">
+                    <h4>Emma Swan / El Cisne Blanco</h4>
+                    <p>La protagonista, una mujer escéptica que se convierte en la “Salvadora” destinada a romper la maldición. Es la hija de Blancanieves y el Príncipe Encantador.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Blancanieves">
+                    <h4>Blancanieves / Mary Margaret</h4>
+                    <p>La madre biológica de Emma, que vive en el mundo real como una maestra de escuela. Es bondadosa y una líder natural.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Príncipe Encantador">
+                    <h4>Príncipe Encantador / David Nolan</h4>
+                    <p>El padre de Emma, que en el mundo real está en coma. Es valiente y leal, siempre luchando por su familia.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Reina Malvada">
+                    <h4>Reina Malvada / Regina Mills</h4>
+                    <p>La antagonista principal de las primeras temporadas y alcaldesa de Storybrooke. Lanzó la maldición para castigar a Blancanieves. Más tarde, se une a los héroes.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Rumpelstiltskin">
+                    <h4>Rumpelstiltskin / Sr. Gold</h4>
+                    <p>Un ser oscuro y poderoso. Es un personaje ambiguo que a menudo actúa por interés propio, pero con un lado trágico debido a su historia y su amor por Belle.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Henry Mills">
+                    <h4>Henry Mills</h4>
+                    <p>El hijo biológico de Emma y el hijo adoptivo de Regina. Es el único que recuerda la historia de los cuentos de hadas y convence a Emma de salvarlos a todos.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Capitán Garfio">
+                    <h4>Capitán Garfio / Killian Jones</h4>
+                    <p>Un pirata malvado que busca venganza contra Rumpelstiltskin. Con el tiempo, se enamora de Emma y se convierte en un héroe.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Belle">
+                    <h4>Belle / Lacey French</h4>
+                    <p>El verdadero amor de Rumpelstiltskin. Es una mujer fuerte y valiente que ve el bien en él.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Caperucita Roja">
+                    <h4>Caperucita Roja / Ruby Lucas</h4>
+                    <p>Una camarera que se transforma en un lobo. Es un personaje leal y muy cercana a Blancanieves.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Zelena">
+                    <h4>Zelena / la Bruja Malvada del Oeste</h4>
+                    <p>La hermanastra de Regina. Es un personaje complejo que busca vengarse de su familia y a menudo se alía con otros villanos.</p>
+                </div>
+            </div>
+            
+            <h3>Plataforma para ver</h3>
+            <div class="streaming-info">
+                <p>La serie completa está disponible en **Disney+**.</p>
+            </div>
+        </section>
+
+        <section id="thundercats" class="series-section">
+            <h2>Thundercats</h2>
+            
+            <h3>Descripción de la serie</h3>
+            <p>Es una serie animada de ciencia ficción y fantasía. La historia se centra en los Thundercats, un grupo de guerreros felinos humanoides que escapan de su planeta moribundo, Thundera. Después de un ataque, su nave espacial aterriza en un planeta desconocido, donde deben enfrentarse a sus enemigos, liderados por el malvado hechicero **Mumm-Ra**.</p>
+            
+            <h3>10 Personajes y sus interacciones</h3>
+            <div class="characters-grid">
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Lion-O">
+                    <h4>Lion-O</h4>
+                    <p>El líder de los Thundercats, un niño que envejece rápidamente y debe aprender a ser un líder adulto y sabio para su equipo.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Cheetara">
+                    <h4>Cheetara</h4>
+                    <p>Una guerrera ágil y veloz con un sexto sentido que la ayuda a predecir el peligro.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Panthro">
+                    <h4>Panthro</h4>
+                    <p>El más fuerte del grupo, un estratega y el constructor de la tecnología de los Thundercats. Es el más protector del equipo.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Tygra">
+                    <h4>Tygra</h4>
+                    <p>El arquitecto y científico del equipo, también un maestro de la invisibilidad. Es un estratega y un personaje racional.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="WilyKit y WilyKat">
+                    <h4>WilyKit y WilyKat</h4>
+                    <p>Los Thundercats más jóvenes. Son hermanos gemelos que son expertos en trampas y artilugios.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Snarf">
+                    <h4>Snarf</h4>
+                    <p>La niñera y compañero de Lion-O. A menudo actúa como una figura paterna para él.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Jaga">
+                    <h4>Jaga</h4>
+                    <p>El líder original de los Thundercats. Muere al principio de la serie, pero su espíritu guía a Lion-O y lo aconseja desde el más allá.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Mumm-Ra">
+                    <h4>Mumm-Ra</h4>
+                    <p>El principal antagonista, un antiguo ser malvado que busca el poder de los Thundercats.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Slithe">
+                    <h4>Slithe</h4>
+                    <p>Un mutante reptiliano y el líder de los Mutantes del planeta Plun-Darr. Es uno de los principales secuaces de Mumm-Ra.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Monkian">
+                    <h4>Monkian</h4>
+                    <p>Un mutante con forma de mono, que a menudo es torpe y cobarde.</p>
+                </div>
+            </div>
+            
+            <h3>Plataforma para ver</h3>
+            <div class="streaming-info">
+                <p>La serie está disponible en **Max**.</p>
+            </div>
+        </section>
+
+        <section id="the-walking-dead" class="series-section">
+            <h2>The Walking Dead</h2>
+            
+            <h3>Descripción de la serie</h3>
+            <p>Es una serie de terror post-apocalíptica basada en el cómic del mismo nombre. La historia sigue a un grupo de supervivientes, liderado por el exoficial de policía **Rick Grimes**, que intenta sobrevivir en un mundo invadido por zombis, conocidos como "caminantes". A medida que avanza la serie, los supervivientes se enfrentan no solo a los zombis, sino también a otros grupos hostiles de humanos.</p>
+            
+            <h3>10 Personajes y sus interacciones</h3>
+            <div class="characters-grid">
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Rick Grimes">
+                    <h4>Rick Grimes</h4>
+                    <p>El protagonista principal de las primeras temporadas. Es un líder nato que lucha por mantener a su grupo con vida, incluso si eso significa tomar decisiones difíciles.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Daryl Dixon">
+                    <h4>Daryl Dixon</h4>
+                    <p>Un experto rastreador y arquero que se convierte en la mano derecha de Rick. Es leal y protector, con una personalidad solitaria pero bondadosa.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Michonne">
+                    <h4>Michonne</h4>
+                    <p>Una guerrera de la espada que se une al grupo de Rick. Es muy fuerte e independiente. Con el tiempo, se convierte en la pareja de Rick.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Glenn Rhee">
+                    <h4>Glenn Rhee</h4>
+                    <p>Un joven que se une al grupo y se convierte en el "mensajero" del grupo, ya que es muy ágil y rápido.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Maggie Greene">
+                    <h4>Maggie Greene</h4>
+                    <p>Hija de un granjero. Se enamora y se casa con Glenn. Es una líder fuerte y protectora.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Carl Grimes">
+                    <h4>Carl Grimes</h4>
+                    <p>El hijo de Rick. Comienza la serie como un niño y madura hasta convertirse en un guerrero y líder.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Carol Peletier">
+                    <h4>Carol Peletier</h4>
+                    <p>Una mujer que al principio es débil y asustadiza, pero que se transforma en una de las supervivientes más fuertes y estratégicas del grupo.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Negan">
+                    <h4>Negan</h4>
+                    <p>Un líder carismático y brutal de un grupo de supervivientes conocido como "Los Salvadores". Es uno de los principales antagonistas de la serie.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Shane Walsh">
+                    <h4>Shane Walsh</h4>
+                    <p>El excompañero de policía de Rick. Tiene una relación complicada con él, especialmente después de creer que Rick estaba muerto.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Lori Grimes">
+                    <h4>Lori Grimes</h4>
+                    <p>La esposa de Rick y madre de Carl. Es un personaje que a menudo lucha por tomar decisiones en el nuevo mundo.</p>
+                </div>
+            </div>
+            
+            <h3>Plataforma para ver</h3>
+            <div class="streaming-info">
+                <p>La serie completa está disponible en **Netflix** y **Disney+**.</p>
+            </div>
+        </section>
+
+        <section id="brigada-a" class="series-section">
+            <h2>Brigada A (The A-Team)</h2>
+            
+            <h3>Descripción de la serie</h3>
+            <p>La trama sigue a un grupo de cuatro ex soldados de las Fuerzas Especiales del Ejército de EE. UU. que son injustamente acusados de un crimen que no cometieron. Huyendo de las autoridades, se convierten en "soldados de fortuna", usando sus habilidades militares para ayudar a los oprimidos, mientras evitan la captura de las fuerzas del orden.</p>
+            
+            <h3>10 Personajes y sus interacciones</h3>
+            <div class="characters-grid">
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Hannibal Smith">
+                    <h4>Coronel John "Hannibal" Smith</h4>
+                    <p>El líder del equipo. Un estratega y maestro del disfraz que siempre tiene un plan para resolver cualquier problema.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Fénix Peck">
+                    <h4>Teniente Templeton "Fénix" Peck</h4>
+                    <p>El estafador del grupo. Se encarga de conseguir el equipo y los suministros necesarios para las misiones, usando su encanto y engaños.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="B.A. Baracus">
+                    <h4>Sargento Bosco "B.A." Baracus</h4>
+                    <p>El experto en vehículos y el hombre fuerte del equipo. Le teme a volar, lo que a menudo lo hace chocar con "Murdock".</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Murdock">
+                    <h4>Capitán H.M. "Murdock" Murdock</h4>
+                    <p>El piloto experto del equipo. Está clínicamente loco y a menudo se comporta de manera excéntrica, pero sus habilidades como piloto son inigualables.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="General Fullbright">
+                    <h4>General Harlan "Bull" Fullbright</h4>
+                    <p>Un oficial militar que persigue incansablemente a la Brigada A para llevarlos ante la justicia.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Amy Allen">
+                    <h4>Amy Allen</h4>
+                    <p>Una periodista que se une al equipo para exponer sus historias. A menudo actúa como su contacto en el exterior.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Tawnia Baker">
+                    <h4>Tawnia Baker</h4>
+                    <p>Una reportera que reemplaza a Amy en las últimas temporadas.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Frankie Santana">
+                    <h4>Frankie "Stockwell" Santana</h4>
+                    <p>Un experto en efectos especiales que se une a la Brigada A en las últimas temporadas.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Coronel Lynch">
+                    <h4>Coronel Lynch</h4>
+                    <p>Uno de los primeros oficiales militares que persiguen a la Brigada A.</p>
+                </div>
+                <div class="character-card">
+                    <img src="https://via.placeholder.com/100" alt="Sargento Leona Hannon">
+                    <h4>Sargento Leona Hannon</h4>
+                    <p>Una militar que ayuda a la Brigada A en algunas misiones.</p>
+                </div>
+            </div>
+            
+            <h3>Plataforma para ver</h3>
+            <div class="streaming-info">
+                <p>Al ser una serie de los años 80, no se encuentra disponible en las principales plataformas de streaming. Su disponibilidad puede variar en servicios de alquiler o compra digital.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Clásicos de la Televisión. Creado por tu asistente de IA.</p>
+    </footer>
+
+</body>
+</html>
